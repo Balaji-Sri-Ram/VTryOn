@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@keyframes gemini-gradient-shift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes gemini-shimmer-sweep {
+  0% {
+    transform: translateX(-100%) skewX(-15deg);
+  }
+  100% {
+    transform: translateX(200%) skewX(-15deg);
+  }
+}
+
+@keyframes gemini-sparkle-pulse {
+  0%, 100% {
+    transform: scale(0.92) rotate(0deg);
+    opacity: 0.75;
+  }
+  50% {
+    transform: scale(1.1) rotate(12deg);
+    opacity: 1;
+  }
+}
+
+@keyframes gemini-image-reveal {
+  0% {
+    opacity: 0;
+    filter: blur(14px);
+    transform: scale(1.02);
+  }
+  100% {
+    opacity: 1;
+    filter: blur(0px);
+    transform: scale(1);
+  }
+}
+
+.gemini-generating-bg {
+  background: linear-gradient(135deg, #eef2ff 0%, #e0f2fe 35%, #f5f3ff 70%, #fdf2f8 100%);
+  background-size: 260% 260%;
+  animation: gemini-gradient-shift 5s ease infinite;
+}
+
+.gemini-shimmer-bar {
+  animation: gemini-shimmer-sweep 2.2s ease-in-out infinite;
+}
+
+.gemini-sparkle {
+  animation: gemini-sparkle-pulse 2.4s ease-in-out infinite;
+}
+
+.gemini-reveal {
+  animation: gemini-image-reveal 0.65s ease-out forwards;
+}
